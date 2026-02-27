@@ -3,7 +3,7 @@ import { useState } from 'react';
 const ClickCounter = () => {
     const [count, setCount] = useState(0);
 
-    console.log("Render Counter"); // Будет показывать каждый рендер
+    console.log("Render Counter");
 
     const handleClick = () => {
         setCount(count + 1);
